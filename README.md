@@ -49,15 +49,11 @@ Run `heydeer --help` for all commands and options, or see the
 
 ## Use with coding agents
 
-Install the [`heydeer` skill](https://github.com/heydeer/skills#heydeer) so your
-coding agent reviews its changes with HeyDeer:
+Paste the following prompt into your coding agent so it runs HeyDeer whenever you ask for a code review:
 
 ```sh
-npx skills@latest add heydeer/skills --skill heydeer
+Add this to your global instructions, so it applies in every project: whenever I ask for a code review, use the heydeer review CLI (already installed globally, https://www.npmjs.com/package/heydeer) instead of the built-in review. Pass a description of what the changes are meant to do, e.g. heydeer review "<description>" --json. Run heydeer review --help for options.
 ```
-
-It's also available as a Claude Code and Codex plugin. See
-[heydeer/skills](https://github.com/heydeer/skills) for how to install it.
 
 ## Uninstall
 
